@@ -1,0 +1,2 @@
+# Nirikshan-The-Desk-Light-That-Catches-Delays-Before-They-Happen
+Government offices handle thousands of service requests every day — pensions, certificates, approvals — each with a deadline (SLA). Right now, delays are noticed only after they happen, because tracking is manual. No one knows which desk or stage is causing the hold-up, and the citizen waiting has no visibility into why their request is stuck
