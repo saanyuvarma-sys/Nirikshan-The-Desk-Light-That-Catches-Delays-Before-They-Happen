@@ -1,5 +1,8 @@
 # 💡 Nirikshan — The Desk Light That Catches Delays Before They Happen 🌠
 
+![Last Commit](https://img.shields.io/github/last-commit/saanyuvarma-sys/=for-the-badge&color=0369A1)
+![Repo Size](https://img.shields.io/github/repo-size/saanyuvarma-sys/=for-the-badge&color=1E293B)
+
 ![AI](https://img.shields.io/badge/AI-Predictive%20SLA-0369A1?style=for-the-badge)
 ![Civic Tech](https://img.shields.io/badge/Civic%20Tech-Workflow%20Monitor-0F766E?style=for-the-badge)
 
