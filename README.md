@@ -6,7 +6,7 @@
 > *"When the desk light turns amber before the deadline even hits:"* 🚨👀
 
 <p align="center">
-  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="320" alt="Alert monitoring meme" />
+  <img src="https://api.memegen.link/images/changemymind/Every_desk_needs_Nirikshan/to_catch_delays_early.png" width="320" alt="Alert monitoring meme" />
 </p>
 
 ---
