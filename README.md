@@ -1,2 +1,13 @@
-# Nirikshan-The-Desk-Light-That-Catches-Delays-Before-They-Happen
-Government offices handle thousands of service requests every day — pensions, certificates, approvals — each with a deadline (SLA). Right now, delays are noticed only after they happen, because tracking is manual. No one knows which desk or stage is causing the hold-up, and the citizen waiting has no visibility into why their request is stuck
+# 💡 Nirikshan — The Desk Light That Catches Delays Before They Happen
+
+**Predictive SLA and desk-level delay detection concept for government service workflows.**
+
+---
+
+## 🚀 Problem Statement
+
+Government offices process thousands of service requests daily—pensions, certificates, and approvals—each with a Service Level Agreement (SLA) deadline. Manual tracking means delays are only noticed after they happen, with little visibility into which desk or stage is causing the bottleneck.
+
+## 💡 Solution Concept
+
+**Nirikshan** aims to analyze service request stages and provide early delay alerts so teams can intervene before an SLA deadline is breached and citizens gain transparency into request progress.
