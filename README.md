@@ -1,13 +1,26 @@
 # 💡 Nirikshan — The Desk Light That Catches Delays Before They Happen
 
-**Predictive SLA and desk-level delay detection concept for government service workflows.**
+![AI](https://img.shields.io/badge/AI-Predictive%20SLA-8F1E22?style=for-the-badge)
+![Civic Tech](https://img.shields.io/badge/Civic%20Tech-Service%20Monitoring-C9922A?style=for-the-badge)
+
+> *"When the desk light turns amber before the deadline even hits:"* 🚨👀
+
+<p align="center">
+  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="320" alt="Alert monitoring meme" />
+</p>
 
 ---
 
-## 🚀 Problem Statement
+## 🚀 Detailed Project Overview
 
-Government offices process thousands of service requests daily—pensions, certificates, and approvals—each with a Service Level Agreement (SLA) deadline. Manual tracking means delays are only noticed after they happen, with little visibility into which desk or stage is causing the bottleneck.
+**Nirikshan** is a civic-tech and AI solution designed to eliminate silent delays in high-volume public service workflows (pensions, certificates, permits, and approvals).
 
-## 💡 Solution Concept
+### 🔍 The Problem
+- Manual tracking only detects SLA breaches **after** they occur.
+- Supervisors lack real-time visibility into which desk or stage is holding up a file.
+- Citizens waiting on essential documents have no transparency into request progress.
 
-**Nirikshan** aims to analyze service request stages and provide early delay alerts so teams can intervene before an SLA deadline is breached and citizens gain transparency into request progress.
+### 💡 The Nirikshan Approach
+- 📊 **Historical & Stage-Level Analysis** — Evaluates desk processing times against SLA thresholds.
+- 🚦 **Proactive Delay Alerts** — Acts like a smart desk light that warns staff *before* a request goes overdue.
+- 🤝 **Citizen Transparency** — Enables clearer status tracking across approval stages.
