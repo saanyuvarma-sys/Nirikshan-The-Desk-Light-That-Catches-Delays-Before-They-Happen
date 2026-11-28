@@ -6,7 +6,7 @@
 > *"Me designing a smart desk light that politely exposes which office desk is holding up the file:"* 💅🚨
 
 <p align="center">
-  <img src="https://api.memegen.link/images/changemymind/Every_service_desk_needs_Nirikshan/so_nobody_waits_in_the_dark.png" width="380" alt="Nirikshan concept meme" />
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="260" alt="Nirikshan concept meme" />
 </p>
 
 ---
