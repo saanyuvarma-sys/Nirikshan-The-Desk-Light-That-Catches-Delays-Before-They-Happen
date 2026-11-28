@@ -1,4 +1,4 @@
-# Nirikshan — The Desk Light That Catches Delays Before They Happen
+# 💡 Nirikshan — The Desk Light That Catches Delays Before They Happen
 
 A civic-tech and AI concept focused on predictive Service Level Agreement (SLA) monitoring and early desk-level bottleneck detection for government service workflows.
 
@@ -9,3 +9,7 @@ Government offices handle thousands of service requests daily—such as pensions
 ## Proposed Solution
 
 **Nirikshan** analyzes stage-level processing timelines and surfaces early delay alerts—functioning as a desk-level indicator that flags bottlenecks before SLA breaches occur and improves transparency for citizens.
+
+<p align="center">
+  <img src="https://media.giphy.com/media/V4NSR1NG2p0KeJJyr5/giphy.gif" width="260" alt="Nirikshan-The-Desk-Light-That-Catches-Delays-Before-They-Happen preview" />
+</p>
